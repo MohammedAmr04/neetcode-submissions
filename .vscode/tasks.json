@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./Data Structures & Algorithms/concatenation-of-array/public/fonts/fa-solid-600.ttf"],
+      "args": ["./Data Structures & Algorithms/concatenation-of-array/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
